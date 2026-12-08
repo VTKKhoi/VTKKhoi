@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Kim Khoi 👋
 
-<!--
-**VTKKhoi/VTKKhoi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Building Practical AI Applications
+📍 **Ho Chi Minh City, Vietnam**
 
-Here are some ideas to get you started:
+<br>
+I'm an Information Technology graduate interested in building practical AI applications and intelligent systems. I enjoy exploring emerging technologies, solving real-world problems, and turning ideas into useful software products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🎓 **Education:** University of Science, VNU-HCM
+
+---
+
+### Contact
+
+  <a href="mailto:kimkhoi2004@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335"
+         alt="Gmail" width="28" height="28"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://discord.com/users/774243162629603328">
+    <img src="https://cdn.simpleicons.org/discord/5865F2"
+         alt="Discord" width="28" height="28"/>
+  </a>
+</p>
